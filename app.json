@@ -1,0 +1,81 @@
+{
+  "name": "DARKZONE-MD",
+  "description": "Javascript WhatsApp bot made by —͞Sk𒆜Crazy Boy..⎯͢⎯",
+  "logo": "https://files.catbox.moe/yst9fu.jpg",
+  "keywords": ["DARKZONE-MD"],
+  "success_url": "/",
+  "stack": "container",
+  "env": {
+    "SESSION_ID": {
+      "description": "Put the session-id here.",
+      "required": true,
+      "value": ""
+    },  
+    
+    "STICKER_NAME": {
+      "description": "type your sticker pack name.",
+      "required": false,
+      "value": "—͞Sk𒆜Crazy Boy..⎯͢⎯"
+    }, 
+      
+    "PREFIX": {
+      "description": "paste your bot prefix note! Don't apply null prefix.",
+      "required": false,
+      "value": "."
+    }, 
+      
+    "ANTI_CALL": {
+      "description": "on anti call anyone not disturb you",
+      "required": false,
+      "value": "false"
+    },
+      
+    "AUTO_DOWNLOADER": {
+      "description": "AUTO DOWNLOADER . TIK,FB,YT ,ETC ",
+      "required": false,
+      "value": "false"
+    },
+    
+    "MODE": {
+      "description": "select your bot work type public-private-inbox-group.",
+      "required": false,
+      "value": "public"
+    },
+
+    "ANTI_DELETE": {
+      "description": "set true for show deleted messages.",
+      "required": false,
+      "value": "true"  
+    },
+    
+    "ALWAYS_ONLINE": {
+      "description": "Make it true if want always online.",
+      "required": false,
+      "value": "false"  
+    },    
+   
+    "AUTO_REPLY": {
+      "description": "Make it true if you want automatic reply.",
+      "required": false,
+      "value": "false"
+    }, 
+
+    "AUTO_STICKER": {
+      "description": "Make it true if you want automatic sticker.",
+      "required": false,
+      "value": "false"
+    }, 
+
+    "AUTO_STATUS_SEEN": {
+      "description": "Make it true for automatic status seen.",
+      "required": true,
+      "value": "true"
+    }, 
+
+    "AUTO_STATUS_REACT": {
+      "description": "make it true for automatic status reaction or like.",
+      "required": true,
+      "value": "false"
+    }, 
+
+    "AUTO_STATUS_SEEN
